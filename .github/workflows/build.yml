@@ -17,4 +17,4 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: MustikDonate
-          path: target/MustikDonate-3.0.jar
+          path: target/MustikDonate-1.0.jar
